@@ -33,9 +33,14 @@
         /* 框内排版样式 */
         .header { display: flex; align-items: center; margin-bottom: 20px; }
         
-        /* 静态图标 */
-        .static-icon {
+        /* 图标 */
+        .life-icon {
             width: 100px; height: 100px;
+            border-radius: 15px;
+            flex-shrink: 0;
+        }
+		.headline-icon {
+            width: 330px; height: 94;
             border-radius: 15px;
             flex-shrink: 0;
         }
@@ -93,8 +98,8 @@
 
     <div class="content-box" id="contentBox">
         <div class="header">
-            <img src="/adventure_origin/res/life_origin.gif" alt="Icon" class="static-icon">
-			<img src="/adventure_origin/res/headline.png" alt="Icon" class="static-icon">
+            <img src="/adventure_origin/res/life_origin.gif" alt="Icon" class="life-icon">
+			<img src="/adventure_origin/res/headline.png" alt="Icon" class="headline-icon">
         </div>
 
         <div class="scrollable-content">
